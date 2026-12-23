@@ -1,7 +1,4 @@
-aptosid-irc (0.7.12) UNRELEASED; urgency=medium
-
-  [ Stefan Lippers-Hollmann ]
-  * NOT RELEASED YET
+aptosid-irc (0.7.12) unstable; urgency=medium
 
   [ Kel Modderman ]
   * irssi: use TLS, port 6697 takes nothing else.
