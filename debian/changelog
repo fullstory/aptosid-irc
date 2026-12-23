@@ -1,6 +1,10 @@
 aptosid-irc (0.7.12) UNRELEASED; urgency=medium
 
+  [ Stefan Lippers-Hollmann ]
   * NOT RELEASED YET
+
+  [ Kel Modderman ]
+  * irssi: use TLS, port 6697 takes nothing else.
 
  -- Stefan Lippers-Hollmann <s.l-h@gmx.de>  Sat, 11 Jul 2026 23:31:18 +0200
 
